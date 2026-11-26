@@ -5,27 +5,27 @@ export declare class UsersController {
     private readonly usersService;
     constructor(usersService: UsersService);
     create(createUserDto: CreateUserDto): Promise<{
-        id: string;
-        name: string;
         email: string;
+        name: string;
         role: import("@prisma/client").$Enums.Role;
+        id: string;
         createdAt: Date;
         updatedAt: Date;
     }>;
     findAll(): Promise<{
-        id: string;
-        name: string;
         email: string;
+        name: string;
         role: import("@prisma/client").$Enums.Role;
+        id: string;
         createdAt: Date;
         updatedAt: Date;
     }[]>;
     getProfile(user: any): any;
     findOne(id: string): Promise<{
-        id: string;
-        name: string;
         email: string;
+        name: string;
         role: import("@prisma/client").$Enums.Role;
+        id: string;
         createdAt: Date;
         updatedAt: Date;
         favICAO: {
@@ -33,11 +33,11 @@ export declare class UsersController {
             aircraft_icao: string;
             owner_id: string;
             owner: {
-                id: string;
-                name: string;
                 email: string;
+                name: string;
                 password: string;
                 role: import("@prisma/client").$Enums.Role;
+                id: string;
                 createdAt: Date;
                 updatedAt: Date;
             };
@@ -45,10 +45,10 @@ export declare class UsersController {
     } | null>;
     update(id: string, updateUserDto: UpdateUserDto): Promise<void>;
     remove(id: string): Promise<{
-        id: string;
-        name: string;
         email: string;
+        name: string;
         role: import("@prisma/client").$Enums.Role;
+        id: string;
         createdAt: Date;
         updatedAt: Date;
         favICAO: {
@@ -56,11 +56,11 @@ export declare class UsersController {
             aircraft_icao: string;
             owner_id: string;
             owner: {
-                id: string;
-                name: string;
                 email: string;
+                name: string;
                 password: string;
                 role: import("@prisma/client").$Enums.Role;
+                id: string;
                 createdAt: Date;
                 updatedAt: Date;
             };

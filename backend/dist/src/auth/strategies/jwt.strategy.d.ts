@@ -7,10 +7,10 @@ export declare class JwtStrategy extends JwtStrategy_base {
     private authService;
     constructor(authService: AuthService);
     validate(payload: any): Promise<{
-        id: string;
         email: string;
         name: string;
         role: import("@prisma/client").$Enums.Role;
+        id: string;
         createdAt: Date;
         updatedAt: Date;
         favICAO: {
@@ -18,11 +18,11 @@ export declare class JwtStrategy extends JwtStrategy_base {
             aircraft_icao: string;
             owner_id: string;
             owner: {
-                id: string;
                 email: string;
                 name: string;
                 password: string;
                 role: import("@prisma/client").$Enums.Role;
+                id: string;
                 createdAt: Date;
                 updatedAt: Date;
             };

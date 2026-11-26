@@ -20,7 +20,7 @@ export class JwtStrategy extends PassportStrategy(Strategy) {
 
             ignoreExpiration: false, // reject expirated tokens 
 
-            secretOrKey: process.env.JWT_SECRET!
+            secretOrKey: secret
             // This MUST match the secret used to sign tokens
 
         })
