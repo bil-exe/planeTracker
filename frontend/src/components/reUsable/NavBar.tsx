@@ -3,7 +3,7 @@ import  { CircleUserRound} from "lucide-react"
 export default function Navbar() {
     return (
         <nav className="h-16 border-b border-slate-800
-      bg-[#101A2B] px-6 flex items-center
+      bg-[#1a2c4b] px-6 flex items-center
       justify-between">
 
             <div className="flex items-center gap-3">
