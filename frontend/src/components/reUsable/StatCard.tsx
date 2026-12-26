@@ -8,11 +8,11 @@ interface StatCardProps {
     description: string
 }
 
-export default function StatCard({ title, value, icon, description }: StatCardProps) {
+export default function StatCard({ title, value, icon, description } : StatCardProps) {
 
     return (
         <>
-            <div className="bg-[#17243A] border
+            <div className="bg-[#485368] border
       border-slate-700/50 rounded-xl p-4
       hover:border-sky-500/40 transition">
 
