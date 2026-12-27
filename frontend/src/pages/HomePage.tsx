@@ -1,7 +1,46 @@
+import { Plane, Search } from "lucide-react";
 import Navbar from "../components/reUsable/NavBar";
 import StatCard from "../components/reUsable/StatCard";
+import FlightSearch from "../components/reUsable/FlightSearch";
+import { useState } from "react";
+import RecentsFlights from "../components/reUsable/RecentFlights";
+import type { flights } from "../types/flights";
+
 
 const HomePage = () => {
+
+const [search, setSearch] = useState("");
+
+const dataFlights: flights[] = [
+  {
+    id: "1",
+    callsign: "AFR123",
+    origin: "Paris",
+    destination: "London",
+    status: "Coming",
+  },
+  {
+    id: "2",
+    callsign: "BAW456",
+    origin: "London",
+    destination: "New York",
+    status: "Coming",
+  },
+  {
+    id: "3",
+    callsign: "DLH789",
+    origin: "Frankfurt",
+    destination: "Paris",
+    status: "Landed",
+  },
+  {
+    id: "4",
+    callsign: "EZY234",
+    origin: "Barcelona",
+    destination: "Paris",
+    status: "Scheduled",
+  },
+];
 
     return (
         <>
@@ -35,8 +74,15 @@ const HomePage = () => {
                             </span>
                         </div>
                     </header>
-                    <StatCard title={""} value={""} icon={null} description={""} /> <StatCard title={""} value={""} icon={null} description={""} />
-                    <StatCard title={""} value={""} icon={null} description={""} />
+                    {/* SEARCH  */}
+                    
+                    <FlightSearch value={search} onChange={setSearch} />
+                    <RecentsFlights flights={dataFlights}/> 
+                    {/* exemple pour l'instant  */}
+                    <StatCard title="Aircrafts" value="12,450" icon={Plane} description="demo data" /> 
+                    
+                    
+
 
                 </main>
 
