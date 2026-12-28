@@ -51,7 +51,7 @@ export default function RecentsFlights({ flights }: RecentFlightsProps) {
                             No flights found 
                         </p>
                     )}
-                    
+
                 </div>
             </section>
 
